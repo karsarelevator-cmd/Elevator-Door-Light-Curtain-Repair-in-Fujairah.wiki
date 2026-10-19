@@ -10,6 +10,6 @@ Building owners and facility managers should work with an experienced service pr
 Karsar Elevators provides [elevator installation](https://karsarelevators.com/elevator-installation-service/), repair, and maintenance services across the UAE. Whether you manage a residential property or a commercial building, professional support can help keep your elevator operating reliably.
 **Need help with an elevator door sensor problem?**
 Contact Karsar Elevators to discuss your repair and maintenance requirements.
-* Website:[ https://karsarelevators.com/blog/elevator-door-light-curtain-repair-in-fujairah/](https://karsarelevators.com/blog/elevator-door-light-curtain-repair-in-fujairah/)
+* Website:[ https://karsarelevators.com/](https://karsarelevators.com/)
 * Phone: +971 55 946 0194
 * Email: karsarliftsescalators@gmail.comWelcome to the Elevator-Door-Light-Curtain-Repair-in-Fujairah wiki!
